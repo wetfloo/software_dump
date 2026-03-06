@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 00050000101C9300,00050000101C9400,00050000101C9500
+name = Steam Controller UI - NTD - US ver
+path = "The Legend of Zelda: Breath of the Wild/Mods/UI/Steam Controller/Steam Controller UI - NTD - US ver"
+description = Changes the controller UI.|Steam Controller UI made by VectorAdw.||Cleaned and updated to BOTW 1.5.0, DLC 3.0 by Pig.
+version = 4

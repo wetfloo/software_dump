@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 00050000101C9300,00050000101C9400,00050000101C9500
+name = PS4 Controller UI - Western
+path = "The Legend of Zelda: Breath of the Wild/Mods/UI/PS4/PS4 UI - Western"
+description = Changes the controller UI.|PS4 UI originally made by Rob N. Hood, updated by spauldhaliwal.||Cleaned and updated to BOTW 1.5.0, DLC 3.0 by Pig.
+version = 4
